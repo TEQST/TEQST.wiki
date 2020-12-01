@@ -1,1 +1,1 @@
-Welcome to the TEQST wiki!
+In this Wiki page you will soon find tutorials and information for the TEQST data collection website.
